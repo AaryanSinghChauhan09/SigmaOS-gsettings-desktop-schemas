@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-gsettings-desktop-schemas — SigmaOS gsettings-desktop-schemas component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-gsettings-desktop-schemas — SigmaOS gsettings-desktop-schemas component SigmaOS-native component
 //!
 //! INI-style config file model (GTK/KDE/Omarchy): sections, key=value, comments, deterministic render.
 //! Principles: single responsibility, fail-fast, defensive programming,
