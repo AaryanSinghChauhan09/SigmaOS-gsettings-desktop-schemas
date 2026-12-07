@@ -6,6 +6,8 @@
 //! component isolation, stable API, deterministic tests.
 #![forbid(unsafe_code)]
 
+pub mod gschema;
+
 use std::collections::BTreeMap;
 use std::fmt;
 

@@ -10,3 +10,5 @@ description = "SigmaOS gsettings-desktop-schemas component SigmaOS-native compon
 [lib]
 name = "sigmaos_gsettings_desktop_schemas"
 path = "src/lib.rs"
+
+[workspace]
