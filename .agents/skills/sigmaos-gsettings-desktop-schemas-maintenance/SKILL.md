@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gsettings-desktop-schemas-maintenance
-description: Maintain SigmaOS-gsettings-desktop-schemas (system): SigmaOS SigmaOS-gsettings-desktop-schemas component
+description: "Maintain SigmaOS-gsettings-desktop-schemas (system): SigmaOS SigmaOS-gsettings-desktop-schemas component"
 ---
 
 # SigmaOS-gsettings-desktop-schemas Maintenance & Parity Skill
