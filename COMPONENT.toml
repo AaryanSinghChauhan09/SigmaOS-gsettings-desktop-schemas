@@ -3,7 +3,7 @@ name = "SigmaOS-gsettings-desktop-schemas"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-gsettings-desktop-schemas component"
+description = "SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool"
 upstream = []
 
 [contract]
