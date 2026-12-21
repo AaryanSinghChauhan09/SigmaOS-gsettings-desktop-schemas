@@ -7,7 +7,7 @@ description = "SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-gsettings-desktop-schemas"]
 depends_on = []
 
 [maturity]
