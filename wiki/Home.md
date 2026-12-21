@@ -4,7 +4,7 @@ SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool.
 
 ## Overview
 
-`SigmaOS-gsettings-desktop-schemas` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-gsettings-desktop-schemas` — SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
