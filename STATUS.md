@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS SigmaOS-gsettings-desktop-schemas component
+- **Description:** SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-gsettings-desktop-schemas` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
