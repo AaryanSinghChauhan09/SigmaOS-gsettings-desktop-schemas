@@ -7,17 +7,17 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-gsettings-desktop-schemas
-- **Description:** SigmaOS SigmaOS-gsettings-desktop-schemas component
+- **Description:** SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool
 - **Implementation:** Rust crate — 3 source file(s), ~784 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-gsettings-desktop-schemas.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 2
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** component
