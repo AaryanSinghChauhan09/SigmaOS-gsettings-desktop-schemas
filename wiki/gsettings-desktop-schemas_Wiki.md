@@ -4,7 +4,7 @@ SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-gsettings-desktop-schemas`
 - **Maturity:** Implemented
 - **Language:** rust
 
