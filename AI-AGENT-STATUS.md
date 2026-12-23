@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-gsettings-desktop-schemas
-- **Description:** SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool
+- **Description:** Gschema.xml + INI tool
 - **Implementation:** Rust — 4 source file(s), ~794 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: strip name-prefix from component description (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
