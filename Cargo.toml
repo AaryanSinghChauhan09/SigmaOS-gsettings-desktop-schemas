@@ -3,7 +3,7 @@ name = "sigmaos_gsettings_desktop_schemas"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool"
+description = "Gschema.xml + INI tool"
 
 [dependencies]
 

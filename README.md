@@ -1,6 +1,6 @@
 # SigmaOS-gsettings-desktop-schemas
 
-- **Description:** SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool
+- **Description:** Gschema.xml + INI tool
 - **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 3 source file(s), ~784 non-empty LOC
 - **Tests:** `tests/` present

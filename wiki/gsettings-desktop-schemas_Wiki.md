@@ -1,6 +1,6 @@
 # SigmaOS-gsettings-desktop-schemas Component Wiki
 
-SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool
+Gschema.xml + INI tool
 
 ## Component contract
 

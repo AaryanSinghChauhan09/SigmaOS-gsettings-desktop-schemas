@@ -1,10 +1,10 @@
 # SigmaOS-gsettings-desktop-schemas
 
-SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool.
+Gschema.xml + INI tool.
 
 ## Overview
 
-`SigmaOS-gsettings-desktop-schemas` — SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool. It follows the fleet-wide
+`SigmaOS-gsettings-desktop-schemas` — Gschema.xml + INI tool. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

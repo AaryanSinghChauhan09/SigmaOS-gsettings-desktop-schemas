@@ -3,7 +3,7 @@ name = "SigmaOS-gsettings-desktop-schemas"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool"
+description = "Gschema.xml + INI tool"
 license = "GPL-3.0-or-later"
 upstream = []
 
